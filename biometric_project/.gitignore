@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# VS Code
+.vscode/
+
+# Data (optional – if you don't want to push large datasets)
+data/
+*.png
+*.jpg
+*.jpeg
+*.pgm
+*.tif
+*.tiff
+
+# Outputs
+outputs/
+*.csv
+*.png
+
+# IDE
+*.swp
+*.swo
+*~
+.DS_Store
